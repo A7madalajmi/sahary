@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahary | Taste the Tradition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Sahary</div>
+    <nav>
+      <a href="#mission">Mission</a>
+      <a href="#vision">Vision</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="cart-container">
+      <button id="cart-btn">🛒 <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Taste the Essence of Arabia</h1>
+    <p>Experience our handmade desserts and drinks crafted with love and heritage.</p>
+    <button class="shop-now" onclick="scrollToProducts()">Shop Now</button>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products">
+    <h2>Our Specialties</h2>
+    <div class="product-list">
+
+      <!-- Date Cake -->
+      <div class="product">
+        <img src="YOUR_IMAGE_PATH/date-cake.jpg" alt="Date Cake">
+        <h3>Date Cake</h3>
+        <p>Moist and rich in flavor, our traditional Date Cake is baked to perfection.</p>
+        <div class="price">$8.99</div>
+        <div class="quantity">
+          <button class="minus">−</button>
+          <input type="number" value="1" min="1" class="qty-input">
+          <button class="plus">+</button>
+        </div>
+        <button class="add-cart" data-name="Date Cake" data-price="8.99">Add to Cart</button>
+      </div>
+
+      <!-- Arabic Coffee -->
+      <div class="product">
+        <img src="YOUR_IMAGE_PATH/arabic-coffee.jpg" alt="Arabic Coffee">
+        <h3>Arabic Coffee</h3>
+        <p>Authentic Arabic blend served with a touch of tradition and warmth.</p>
+        <div class="price">$4.50</div>
+        <div class="quantity">
+          <button class="minus">−</button>
+          <input type="number" value="1" min="1" class="qty-input">
+          <button class="plus">+</button>
+        </div>
+        <button class="add-cart" data-name="Arabic Coffee" data-price="4.50">Add to Cart</button>
+      </div>
+
+      <!-- Tart Cake -->
+      <div class="product">
+        <img src="YOUR_IMAGE_PATH/tart-cake.jpg" alt="Tart Cake">
+        <h3>Tart Cake</h3>
+        <p>A delicious blend of sweetness and crunch, perfect for any occasion.</p>
+        <div class="price">$6.99</div>
+        <div class="quantity">
+          <button class="minus">−</button>
+          <input type="number" value="1" min="1" class="qty-input">
+          <button class="plus">+</button>
+        </div>
+        <button class="add-cart" data-name="Tart Cake" data-price="6.99">Add to Cart</button>
+      </div>
+
+      <!-- Ice Latte -->
+      <div class="product">
+        <img src="YOUR_IMAGE_PATH/ice-latte.jpg" alt="Ice Latte">
+        <h3>Ice Latte</h3>
+        <p>Cool and creamy, the perfect companion for your busy day.</p>
+        <div class="price">$5.75</div>
+        <div class="quantity">
+          <button class="minus">−</button>
+          <input type="number" value="1" min="1" class="qty-input">
+          <button class="plus">+</button>
+        </div>
+        <button class="add-cart" data-name="Ice Latte" data-price="5.75">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section id="mission" class="info">
+    <h2>Our Mission</h2>
+    <p>To bring the authentic taste of Arabian desserts and coffee to every heart through passion, quality, and tradition.</p>
+  </section>
+
+  <!-- Vision -->
+  <section id="vision" class="info">
+    <h2>Our Vision</h2>
+    <p>To be the most loved Arabian dessert and coffee brand that connects cultures through flavor and warmth.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Riyadh, Saudi Arabia</p>
+    <p>📞 +966 555 123 456</p>
+    <p>📧 saharydesserts@email.com</p>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+      <span id="close-cart">&times;</span>
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <div class="cart-total">Total: $<span id="total-price">0.00</span></div>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Sahary. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
